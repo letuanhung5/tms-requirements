@@ -1,1 +1,5 @@
-
+blank_issues_enabled: false
+contact_links:
+  - name: Xem Kanban Board
+    url: https://github.com/letuanhung5/tms-requirements/projects
+    about: Xem trạng thái các yêu cầu trên Kanban board
